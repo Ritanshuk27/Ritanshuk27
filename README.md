@@ -1,6 +1,6 @@
 <h1 align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=28&duration=1800&pause=1000&color=00D8FF&center=true&vCenter=true&repeat=true&width=600&lines=RITANSHU+KUMAR+SINGH;Full+Stack+Developer;Java+Backend+Engineer;Problem+Solver"
+    src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=28&duration=1800&pause=1000&color=00D8FF&center=true&vCenter=true&repeat=true&width=600&lines=RITANSHU+KUMAR;Full+Stack+Developer;Problem+Solver"
   />
 </h1>
 
@@ -137,7 +137,6 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=ritanshuk27&label=Profile%20Views&color=00d8ff&style=flat)](https://github.com/ritanshuk27)
 
-### 💭 *"Code is poetry written in logic."*
 
 </div>
 
