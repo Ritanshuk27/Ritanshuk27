@@ -1,12 +1,12 @@
 <h1 align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=28&duration=1800&pause=1000&color=00D8FF&center=true&vCenter=true&repeat=true&width=600&lines=RITANSHU+KUMAR;Full+Stack+Developer;Problem+Solver"
+    src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=28&duration=1800&pause=10000&color=00D8FF&center=true&vCenter=true&repeat=true&width=600&lines=RITANSHU+KUMAR;Full+Stack+Developer;Problem+Solver"
   />
 </h1>
 
 <h3 align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=1500&pause=1000&color=7dd3fc&center=true&vCenter=true&repeat=true&width=600&lines=JAVA+%7C+SPRING+BOOT+%7C+HIBERNATE;DSA+%7C+LEETCODE+%7C+PROBLEM+SOLVING;WEB+DEV+%7C+REACT+%7C+JAVASCRIPT"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=1500&pause=10000&color=7dd3fc&center=true&vCenter=true&repeat=true&width=600&lines=JAVA+%7C+SPRING+BOOT+%7C+HIBERNATE;DSA+%7C+LEETCODE+%7C+PROBLEM+SOLVING;WEB+DEV+%7C+REACT+%7C+JAVASCRIPT"
   />
 </h3>
 
