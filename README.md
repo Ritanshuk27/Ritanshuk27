@@ -89,7 +89,7 @@
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ritanshuk27&bg_color=050f2c&color=00d8ff&line=00d8ff&point=ffffff&area=true&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ritanshuk27&bg_color=050f2c&color=00d8ff&line=00d8ff&point=ffffff&area=true&hide_border=true"/>
 </div>
 
 ---
@@ -97,11 +97,11 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ritanshuk27&show_icons=true&theme=algolia&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ritanshuk27&show_icons=true&theme=algolia&hide_border=true"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritanshuk27&layout=compact&theme=algolia&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritanshuk27&layout=compact&theme=algolia&hide_border=true"/>
 </div>
 
 ---
@@ -135,8 +135,7 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=ritanshuk27&label=Profile%20Views&color=00d8ff&style=flat)](https://github.com/ritanshuk27)
-
+[![Profile Views](https://komarev.com/ghpvc/?username=Ritanshuk27&label=Profile%20Views&color=00d8ff&style=flat)](https://github.com/Ritanshuk27)
 
 </div>
 
