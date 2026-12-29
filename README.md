@@ -26,7 +26,8 @@
 
 - 💻 Full stack developer working with the **MERN stack**
 - 🧩 I enjoy **Data Structures & Algorithms** and solving problems on LeetCode
-- 📫 Reach me at **ritanshukumarsingh@gmail.com**
+- 🧩 Enjoy Data Structures & Algorithms and solving problems on LeetCode.
+- 📫 Reach me at **ritanshuk101@gmail.com**
 
 ---
 
